@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <title>Althea Oriana Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+  <nav>
+    <div class="nav-container">
+      <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+        <span>Althea</span>
+      </div>
+      <div class="links">
+        <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="#home">Home</a></div>
+        <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="#skills-section">Skills</a></div>
+        <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="#projects-section">Projects</a></div>
+        <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500"><a href="#benefits-section">About</a></div>
+        <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600"><a href="https://icloudph.com/prmsu-main/sias/">Enroll Now</a></div>
+      </div>
+      <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+    </div>
+    <div class="dropdown">
+      <div class="links">
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">Skills</a>
+        <a href="">Services</a>
+        <a href="">Blogs</a>
+        <a href="">Contact Us</a>
+        <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+      </div>
+    </div>
+  </nav>
+
+  <section class="home" id="home">
+    <div class="main-container">
+      <div class="image" data-aos="zoom-in-right" data-aos-duration="2500">
+        <img src="imgs/feslak.jpg" alt="Althea Oriana - Computer Science Student">
+      </div>
+      <div class="content">
+        <h1 data-aos="fade-left" data-aos-duration="1000" data-aos-delay="800">Hey I'm <span>Althea</span></h1>
+        <div class="typewriter" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="900">I'm a student from PRMSU</div>
+        <p data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1000">Hi, I'm Althea E. Oriana 👋
+
+          As a proud Computer Science student at President Ramon Magsaysay State University, I'm continuously developing my skills and knowledge in the world of technology. PRMSU provides a strong learning environment, supportive professors, and hands-on opportunities that help me grow both academically and professionally.
+
+          Being part of this program inspires me to think critically, solve problems creatively, and stay curious about the fast-evolving field of computing. PRMSU truly equips its students with the foundation and confidence to excel in the tech industry.
+
+          Let's connect and showcase the excellence and innovation that PRMSU brings to the field of Computer Science. 💙✨</p>
+        <div class="social-links" data-aos="flip-down" data-aos-duration="1000" data-aos-delay="1200">
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Skills Section - Fixed Structure -->
+  <section class="skills-section" id="skills-section">
+    <h2>Skills that I learn in Computer Science</h2>
+    <ul>
+      <li>Programming (Python, Java, JavaScript)</li>
+      <li>Web Development (HTML, CSS, JS)</li>
+      <li>Database Management (MySQL, SQL)</li>
+      <li>Problem-Solving & Logical Thinking</li>
+      <li>Data Structures & Algorithms</li>
+    </ul>
+  </section>
+
+  <!-- Projects Section - Fixed Structure -->
+  <section class="projects-section" id="projects-section">
+    <h2>Recent Projects</h2>
+    <div class="projects-list">
+      <div class="project-card">
+        <h3>Personal Website</h3>
+        <p>A modern, responsive website showcasing personal background and portfolio.</p>
+      </div>
+      <div class="project-card">
+        <h3>Booking System</h3>
+        <p>A simple booking and scheduling system with user-friendly UI and basic data handling.</p>
+      </div>
+      <div class="project-card">
+        <h3>Calculator App</h3>
+        <p>A functional calculator built using HTML, CSS, and JavaScript.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="benefits-section" id="benefits-section">
+    <h2>Benefits of Studying Computer Science</h2>
+    <div class="benefits-list">
+      <div class="benefit-card">
+        <h3>High-Demand Career</h3>
+        <p>Computer Science graduates are highly sought-after in many industries worldwide.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>Strong Problem-Solving Skills</h3>
+        <p>CS helps develop logical thinking and analytical skills used in real-world situations.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>Innovation & Creativity</h3>
+        <p>You learn to build new technologies, apps, and solutions that impact society.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>Flexible Career Paths</h3>
+        <p>From web development to AI, cybersecurity, and software engineering—many paths are open.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>Global Opportunities</h3>
+        <p>CS skills are needed everywhere, giving you career opportunities worldwide.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enroll Section -->
+  <section class="enroll-section" id="enroll-section">
+    <h2>How to Enroll in PRMSU</h2>
+    <div class="enroll-steps">
+      <div class="enroll-card">
+        <h3>1. Prepare Requirements</h3>
+        <p>Get your report card, birth certificate, ID photos, and other documents needed for admission.</p>
+      </div>
+      <div class="enroll-card">
+        <h3>2. Fill Out the Online Application</h3>
+        <p>Visit the PRMSU official website and complete the online admission form.</p>
+      </div>
+      <div class="enroll-card">
+        <h3>3. Take the Admission Test</h3>
+        <p>Wait for your schedule and take the entrance examination required for your program.</p>
+      </div>
+      <div class="enroll-card">
+        <h3>4. Submit Your Documents</h3>
+        <p>Bring all required documents to the campus for verification and evaluation.</p>
+      </div>
+      <div class="enroll-card">
+        <h3>5. Proceed with Enrollment</h3>
+        <p>Once accepted, complete the official enrollment process.</p>
+      </div>
+      <div class="enroll-card">
+        <h3>6. Start Your Journey!</h3>
+        <p>Attend orientations, explore the campus, and begin your life as a proud PRMSU student.</p>
+      </div>
+    </div>
+
+    <!-- ENROLL NOW BUTTON -->
+    <div class="enroll-button-container">
+      <a href="https://icloudph.com/prmsu-main/sias/" target="_blank" class="enroll-btn">ENROLL NOW!</a>
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      offset: 0
+    });
+  </script>
+  <script>
+    function hamburg() {
+      const navbar = document.querySelector(".dropdown")
+      navbar.style.transform = "translateY(0px)"
+    }
+
+    function cancel() {
+      const navbar = document.querySelector(".dropdown")
+      navbar.style.transform = "translateY(-500px)"
+    }
+  </script>
+</body>
+</html>
